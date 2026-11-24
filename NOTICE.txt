@@ -1,0 +1,16 @@
+The prepared API knowledge graph inputs in referenced_sources/ include source
+files, API descriptions, and examples from the FEniCS projects listed below.
+See referenced_sources/binding_sources.json for per-file attribution and
+the SHA-256 digest of each prepared input.
+
+DOLFINx
+https://github.com/FEniCS/dolfinx/tree/b8375fa9fb932cbfce43005eeb4a3d52293f428b
+License texts: licenses/dolfinx/COPYING and licenses/dolfinx/COPYING.LESSER
+
+Basix
+https://github.com/FEniCS/basix/tree/ea9b65c6f94734d9ccae36ba924f66e6596abeb8
+License text: licenses/basix/LICENSE
+
+UFL
+https://github.com/FEniCS/ufl/tree/902582a2c9932cf2b46a3a0219c784e8325a2a1c
+License texts: licenses/ufl/COPYING and licenses/ufl/COPYING.LESSER
